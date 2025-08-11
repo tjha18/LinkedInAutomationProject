@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LinkedIn Automation Project (BDD with Behave & Selenium)
 
 This project automates LinkedIn login functionality using **Python**, **Selenium WebDriver**, and **BDD (Behave)** framework.  
