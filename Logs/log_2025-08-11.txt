@@ -1,0 +1,11 @@
+2025-08-11 21:01:47,093 - logUtil.py:[20] - [INFO] - log
+2025-08-11 21:03:59,957 - logUtil.py:[20] - [INFO] - log
+2025-08-11 21:05:48,908 - logUtil.py:[20] - [INFO] - log
+2025-08-11 21:06:57,271 - logUtil.py:[20] - [INFO] - log
+2025-08-11 21:07:07,600 - BasePage.py:[38] - [INFO] - Writing the 'jainnritika91@gmail.com' in the Element: email_ID
+2025-08-11 21:07:07,798 - BasePage.py:[38] - [INFO] - Writing the 'Abcd@2025' in the Element: password_ID
+2025-08-11 21:07:10,887 - BasePage.py:[25] - [INFO] - Clicking on the Element: signin_XPATH
+2025-08-11 21:20:44,401 - logUtil.py:[20] - [INFO] - log
+2025-08-11 21:21:41,034 - BasePage.py:[38] - [INFO] - Writing the 'jainnritika91@gmail.com' in the Element: email_ID
+2025-08-11 21:21:41,390 - BasePage.py:[38] - [INFO] - Writing the 'Abcd@2025' in the Element: password_ID
+2025-08-11 21:22:03,821 - BasePage.py:[25] - [INFO] - Clicking on the Element: signin_XPATH

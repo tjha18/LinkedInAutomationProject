@@ -1,0 +1,35 @@
+# ---- Python cache files ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- Virtual Environment ----
+venv/
+
+# ---- IDE Settings ----
+.idea/
+.vscode/
+
+# ---- OS-specific files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Temporary files ----
+*.tmp
+*.swp
+
+# ---- Test & coverage files ----
+.coverage
+.pytest_cache/
+htmlcov/
+
+# ---- Environment variables ----
+.env
+.env.*
+
+# ---- Build artifacts ----
+build/
+dist/
+*.egg-info/
