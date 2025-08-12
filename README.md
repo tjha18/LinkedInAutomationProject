@@ -9,20 +9,20 @@ It follows the **Page Object Model (POM)** structure for maintainability and sca
 ## 📂 Project Structure
 
 ConfigurationData/ - Stores configuration files (conf.ini) features/ - Contains feature files and step definitions ├── PageObjects/ - Page Object classes ├── steps/ - Step definition files ├── environment.py - Behave environment setup Logs/ - Execution logs Reports/ - Test reports Utilities/ - Helper utility functions requirements.txt - Python dependencies behave.ini - Behave configuration venv/ - Python virtual environment (ignored in Git) .idea/ - IDE-specific settings (ignored in Git)
-
+pip
 ---
 
 ## 🛠️ Installation & Setup
-ent
 
-python -m venv venv
-# On Windows
+
 ### 1. Clone the repository
 ```bash
 git clone https://https://github.com/tjha18.git
 cd LinkedInAutomationProject
 
-2. Create and activate a virtual environm
+2. Create and activate a virtual environment
+python -m venv venv
+# On Windows
 venv\Scripts\activate
 # On Mac/Linux
 source venv/bin/activate
